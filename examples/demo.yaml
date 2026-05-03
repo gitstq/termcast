@@ -1,0 +1,58 @@
+# TermCast Demo Script Example
+# This script demonstrates TermCast's YAML-driven demo capabilities.
+
+title: "TermCast Quick Demo"
+description: "A quick demonstration of TermCast features"
+author: "gitstq"
+
+settings:
+  cols: 80
+  rows: 24
+  cursor: block
+  theme: monokai
+
+steps:
+  # Step 1: Show a welcome message
+  - type: output
+    text: "🎬 Welcome to TermCast!"
+    delay: 0.5
+
+  - type: output
+    text: "   Lightweight Terminal Recording & Demo Engine"
+    delay: 0.3
+
+  - type: wait
+    duration: 0.5
+
+  # Step 2: Show help
+  - type: command
+    command: "termcast --help"
+    prompt: "$ "
+    delay: 0.8
+
+  # Step 3: List themes
+  - type: command
+    command: "termcast themes"
+    prompt: "$ "
+    delay: 0.5
+
+  # Step 4: Show recording info
+  - type: command
+    command: "termcast info session.cast"
+    prompt: "$ "
+    delay: 0.5
+
+  # Step 5: Export demo
+  - type: command
+    command: "termcast export session.cast -f svg -o demo.svg"
+    prompt: "$ "
+    delay: 0.5
+
+  # Step 6: Finish
+  - type: output
+    text: ""
+    delay: 0.3
+
+  - type: output
+    text: "✅ Demo completed! Visit: https://github.com/gitstq/termcast"
+    delay: 0.5
